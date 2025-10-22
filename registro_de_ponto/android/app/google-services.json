@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707246832885",
+    "project_id": "geoponto08",
+    "storage_bucket": "geoponto08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707246832885:android:b10238f898203227bf99bc",
+        "android_client_info": {
+          "package_name": "com.example.registro_de_ponto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZoDVgkXrF9WlR1v4kKEjaaNhRmdPlvpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
